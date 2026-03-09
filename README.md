@@ -42,3 +42,10 @@ dotnet publish -c Release -r win-x64 --self-contained true /p:PublishSingleFile=
 
 Now you can open VSCode in the extension source code and click `F5` to test the extension. Any updates done to the server can easily be reloaded from VSCode with the extension tester.
 
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-09
